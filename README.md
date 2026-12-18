@@ -62,7 +62,7 @@ FastAPI · CI/CD · LLMOps
 </table>
 
 ---
-<h2>03 / TECHNOLOGY STACK</h2>
+<h2> TECHNOLOGY STACK</h2>
 
 <h3>AI & Generative AI</h3>
 
